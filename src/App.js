@@ -7,7 +7,7 @@ import {
   useTracks,
   RoomContext,
 } from "@livekit/components-react";
-import { Room, Track } from "livekit-client";
+import { Room, Track,createLocalTracks } from "livekit-client";
 import "@livekit/components-styles";
 import "./App.css";
 
@@ -23,7 +23,7 @@ export default function App() {
   const [token, setToken] = useState(null);
 
   // 👇 Replace with your LiveKit Cloud or self-hosted URL
-  const serverUrl = process.env.LIVEKIT_URL;
+  const serverUrl = process.env.REACT_APP_LIVEKIT_URL;
 
   // 👇 Replace with your Go backend URL (your token endpoint)
   const fetchToken = async () => {
